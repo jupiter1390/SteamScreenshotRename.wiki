@@ -6,7 +6,7 @@ SteamScreenshotRename은 스팀 스크린샷의 분류를 더욱 편리하게 �
 # 설명
 본 프로젝트는 스팀 api를 이용해 게임id를 게임 제목으로 바꿉니다. 내부에 캐시용 딕셔너리를 사용해서 이미 받아온 게임 id는 딕셔너리에서 참조합니다. 사용자는 로그를 통해 어떤 파일이 어떻게 제목이 바뀌었는지 확인 가능합니다.
 
-실행을 위해서, 다음을 통해 `PyYAML, python-steam-api`를 `pip`로 설치해주세요.
+실행을 위해서, 다음을 통해 `PyYAML`, `python-steam-api`를 `pip`로 설치해주세요.
 ```shell
 $ pip install pyyaml python-steam-api
 ```
