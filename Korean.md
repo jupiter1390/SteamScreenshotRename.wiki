@@ -20,4 +20,4 @@ $ pip install pyyaml python-steam-api
 ### 2. 기능 건의
 만약 여러분이 이 프로그램을 사용하며 불편하거나, 혹은 추가해줬으면 하는 기능이 있다면 역시 [이슈](https://github.com/jupiter1390/SteamScreenshotRename/issues)탭에 알려주세요! 다채롭고 새로운 아이디어는 언제나 환영입니다.
 ## 코딩 숙련자의 경우
-만약 여러분이 파이썬을 능숙하게 다루는 숙련자라면, 여러분의 기여는 항상 환영합니다. 여러분의 멋진 손놀림은 언제나 이 프로젝트의 빛과 소금이 될 것입니다. 언제든지 Pull Request를 통해 개선할 부분을 알려주세요!
+만약 여러분이 파이썬을 능숙하게 다루는 숙련자라면, 여러분의 기여는 항상 환영합니다. 여러분의 멋진 손놀림은 언제나 이 프로젝트의 빛과 소금이 될 것입니다. 언제든지 [Pull Request](https://github.com/jupiter1390/SteamScreenshotRename/pulls)를 통해 개선할 부분을 알려주세요!
