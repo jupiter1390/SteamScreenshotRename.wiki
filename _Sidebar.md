@@ -1,5 +1,5 @@
 # Home
-[Home](https://github.com/jupiter1390/SteamScreenshotRename/wiki)
+* [Home](https://github.com/jupiter1390/SteamScreenshotRename/wiki)
 
 # Language
 * [English](https://github.com/jupiter1390/SteamScreenshotRename/wiki/English)
