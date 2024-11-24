@@ -20,5 +20,5 @@ Even if you have no knowledge in coding, you can still contribute.
 This program may have few bugs. If you find any of them, please notify us via [Issues](https://github.com/jupiter1390/SteamScreenshotRename/issues). It will help us a lot.
 ## 2. Suggestions
 If you experience any inconvinience or need more feature while using this program, please notify us via [Issues](https://github.com/jupiter1390/SteamScreenshotRename/issues). New ideas are welcome!
-## Coders
+## Yes I can do coding
 If you're fluent in using Python, your help will significantly improve our small project! Help us via [Pull requests](https://github.com/jupiter1390/SteamScreenshotRename/pulls) If you have any better suggestions!
