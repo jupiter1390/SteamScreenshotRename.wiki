@@ -10,6 +10,7 @@ SteamScreenshotRename은 스팀 스크린샷의 분류를 더욱 편리하게 �
 ```shell
 $ pip install pyyaml python-steam-api
 ```
+> 해당 명령은 `Windows` 환경에서 작동을 확인했습니다. 기타 다른 환경은 이 문서에 기여해서 알려주세요.
 
 # 기여
 먼저, 여러분이 코드를 모르는 일반 사용자라도 얼마든지 기여할 수 있습니다.
