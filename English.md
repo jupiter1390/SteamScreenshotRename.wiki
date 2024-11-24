@@ -4,7 +4,7 @@ Welcome to SteamScreenshotRename Wiki!
 SteamScreenshotRename makes Steam Screenshot name more readable, utilziing Python Steam API to changing name.
 
 # Description
-This project uses Python Steam API to change steam game id into steam in-store name. Using dictionary as cache, it saves time by using already fetched game id data. The name change result is printed so user can see it.
+This project uses Python Steam API to change steam game id into steam in-store name. Using dictionary as cache, it saves time by using already fetched game id data. The name change result is printed on console.
 
 
 Before launching, you need to install `PyYAML` and `python-steam-api` via `pip`:
