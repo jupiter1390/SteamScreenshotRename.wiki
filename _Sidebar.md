@@ -1,3 +1,4 @@
+# Home
 [Home](https://github.com/jupiter1390/SteamScreenshotRename/wiki)
 
 # Language
