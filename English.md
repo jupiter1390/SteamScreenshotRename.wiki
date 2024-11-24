@@ -11,7 +11,7 @@ Before launching, you need to install `PyYAML` and `python-steam-api` via `pip`:
 ```shell
 $ pip install pyyaml python-steam-api
 ```
-> This guide is written for `Windows`. For other operating system you can contribute guide.
+> This guide is written for `Windows x86_64`. For other operating system you can contribute guide.
 
 # Contribution
 Even if you have no knowledge in coding, you can still contribute.
